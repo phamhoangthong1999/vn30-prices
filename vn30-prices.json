@@ -1,182 +1,182 @@
 [
   {
     "sym": "ACB",
-    "price": 19000,
-    "change": 2.4,
-    "date": "29/12/2026"
+    "price": 18950,
+    "change": -0.3,
+    "date": "30/12/2026"
   },
   {
     "sym": "BCM",
-    "price": 26500,
-    "change": -0.4,
-    "date": "29/12/2026"
+    "price": 23200,
+    "change": -12.5,
+    "date": "30/12/2026"
   },
   {
     "sym": "BID",
     "price": 23050,
-    "change": 4.3,
-    "date": "29/12/2026"
+    "change": 0,
+    "date": "30/12/2026"
   },
   {
     "sym": "BVH",
-    "price": 49500,
-    "change": 4.4,
-    "date": "29/12/2026"
+    "price": 49350,
+    "change": -0.3,
+    "date": "30/12/2026"
   },
   {
     "sym": "CTG",
-    "price": 27850,
-    "change": 1.6,
-    "date": "29/12/2026"
+    "price": 27750,
+    "change": -0.4,
+    "date": "30/12/2026"
   },
   {
     "sym": "FPT",
-    "price": 45400,
-    "change": 1.3,
-    "date": "29/12/2026"
+    "price": 44600,
+    "change": -1.8,
+    "date": "30/12/2026"
   },
   {
     "sym": "GAS",
-    "price": 68000,
-    "change": 3,
-    "date": "29/12/2026"
+    "price": 66900,
+    "change": -1.6,
+    "date": "30/12/2026"
   },
   {
     "sym": "GVR",
-    "price": 24100,
-    "change": 1.7,
-    "date": "29/12/2026"
+    "price": 24600,
+    "change": 2.1,
+    "date": "30/12/2026"
   },
   {
     "sym": "HDB",
-    "price": 20250,
-    "change": 0.7,
-    "date": "29/12/2026"
+    "price": 20500,
+    "change": 1.2,
+    "date": "30/12/2026"
   },
   {
     "sym": "HPG",
     "price": 18250,
-    "change": 2.5,
-    "date": "29/12/2026"
+    "change": 0,
+    "date": "30/12/2026"
   },
   {
     "sym": "MBB",
-    "price": 16950,
-    "change": 2.1,
-    "date": "29/12/2026"
+    "price": 17000,
+    "change": 0.3,
+    "date": "30/12/2026"
   },
   {
     "sym": "MSN",
     "price": 61900,
-    "change": 1.5,
-    "date": "29/12/2026"
+    "change": 0,
+    "date": "30/12/2026"
   },
   {
     "sym": "MWG",
-    "price": 65000,
-    "change": 1.6,
-    "date": "29/12/2026"
+    "price": 65300,
+    "change": 0.5,
+    "date": "30/12/2026"
   },
   {
     "sym": "PLX",
-    "price": 25450,
-    "change": 1.8,
-    "date": "29/12/2026"
+    "price": 25600,
+    "change": 0.6,
+    "date": "30/12/2026"
   },
   {
     "sym": "POW",
-    "price": 12250,
-    "change": 0,
-    "date": "29/12/2026"
+    "price": 12500,
+    "change": 2,
+    "date": "30/12/2026"
   },
   {
     "sym": "SAB",
-    "price": 40500,
-    "change": 0.4,
-    "date": "29/12/2026"
+    "price": 41750,
+    "change": 3.1,
+    "date": "30/12/2026"
   },
   {
     "sym": "SHB",
-    "price": 9320,
-    "change": -7.3,
-    "date": "29/12/2026"
+    "price": 9230,
+    "change": -1,
+    "date": "30/12/2026"
   },
   {
     "sym": "SSB",
     "price": 14350,
-    "change": 1.1,
-    "date": "29/12/2026"
+    "change": 0,
+    "date": "30/12/2026"
   },
   {
     "sym": "SSI",
-    "price": 16650,
-    "change": 3.1,
-    "date": "29/12/2026"
+    "price": 16850,
+    "change": 1.2,
+    "date": "30/12/2026"
   },
   {
     "sym": "STB",
-    "price": 66100,
-    "change": 0,
-    "date": "29/12/2026"
+    "price": 65800,
+    "change": -0.5,
+    "date": "30/12/2026"
   },
   {
     "sym": "TCB",
-    "price": 18150,
-    "change": 3.1,
-    "date": "29/12/2026"
+    "price": 18200,
+    "change": 0.3,
+    "date": "30/12/2026"
   },
   {
     "sym": "TPB",
-    "price": 11750,
-    "change": 1.7,
-    "date": "29/12/2026"
+    "price": 11700,
+    "change": -0.4,
+    "date": "30/12/2026"
   },
   {
     "sym": "VCB",
-    "price": 44500,
-    "change": 3.9,
-    "date": "29/12/2026"
+    "price": 44350,
+    "change": -0.3,
+    "date": "30/12/2026"
   },
   {
     "sym": "VHM",
-    "price": 48000,
-    "change": -2.1,
-    "date": "29/12/2026"
+    "price": 48600,
+    "change": 1.2,
+    "date": "30/12/2026"
   },
   {
     "sym": "VIB",
-    "price": 13450,
+    "price": 13700,
     "change": 1.9,
-    "date": "29/12/2026"
+    "date": "30/12/2026"
   },
   {
     "sym": "VIC",
-    "price": 244000,
-    "change": 0,
-    "date": "29/12/2026"
+    "price": 245000,
+    "change": 0.4,
+    "date": "30/12/2026"
   },
   {
     "sym": "VJC",
-    "price": 143900,
-    "change": 1.2,
-    "date": "29/12/2026"
+    "price": 148000,
+    "change": 2.8,
+    "date": "30/12/2026"
   },
   {
     "sym": "VNM",
-    "price": 54900,
-    "change": 2.8,
-    "date": "29/12/2026"
+    "price": 55000,
+    "change": 0.2,
+    "date": "30/12/2026"
   },
   {
     "sym": "VPB",
     "price": 18150,
-    "change": 1.1,
-    "date": "29/12/2026"
+    "change": 0,
+    "date": "30/12/2026"
   },
   {
     "sym": "VRE",
-    "price": 22100,
-    "change": 1.1,
-    "date": "29/12/2026"
+    "price": 21900,
+    "change": -0.9,
+    "date": "30/12/2026"
   }
 ]
